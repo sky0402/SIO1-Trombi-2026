@@ -3,6 +3,23 @@
     background-image: url("ROMAND/raphael.webp");
     background-size: cover;
     background-position: center;
+    animation: raphael 6s ease-in-out infinite alternate;
+}
+
+/* l'image zoome et se décale doucement, en boucle */
+@keyframes raphael {
+    from { background-size: 300%; background-position: 0% 50%; }
+    to   { background-size: 400%; background-position: 100% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #ROMAND { animation: none; }
+}
+
+/* photo plus petite et centrée pour laisser voir le fond */
+#ROMAND img {
+    width: 75%;
+    margin: 0 auto;
 }
 
 /* fond sombre et chargé : texte blanc avec ombre pour rester lisible */
@@ -10,4 +27,16 @@
     color: white;
     font-weight: bold;
     text-shadow: 0 0 4px black, 0 0 8px black;
+    animation: nom 6s linear infinite;
+}
+
+/* le nom passe par les couleurs de l'image, en boucle */
+@keyframes nom {
+    0%, 100% { color: #FFD54F; }
+    33%      { color: #FF8A3D; }
+    66%      { color: #4DE1E8; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #ROMAND p { animation: none; }
 }
