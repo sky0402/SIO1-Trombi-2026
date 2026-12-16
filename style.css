@@ -1,3 +1,13 @@
 #ROMAND {
     border-color: #D97757;
+    background-image: url("ROMAND/raphael.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+/* fond sombre et chargé : texte blanc avec ombre pour rester lisible */
+#ROMAND p {
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 4px black, 0 0 8px black;
 }
